@@ -1,0 +1,94 @@
+/* ===== Review Section ===== */
+.review-section {
+    margin-top: 24px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(0,0,0,0.08);
+  }
+  
+  .review-title {
+    margin: 0 0 12px;
+    font-size: 20px;
+  }
+  
+  .review-form {
+    display: grid;
+    gap: 12px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    margin-bottom: 16px;
+  }
+  
+  .row { display: grid; gap: 8px; }
+  .row.two { grid-template-columns: 1fr 1fr; gap: 12px; }
+  .row.end { display: flex; justify-content: flex-end; }
+  
+  .field { display: grid; gap: 6px; }
+  
+  input[type="text"],
+  input[type="password"],
+  input[type="number"],
+  textarea {
+    border: 1px solid #d9d9d9;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 14px;
+    outline: none;
+  }
+  input:focus, textarea:focus { border-color: #111; }
+  
+  .btn {
+    padding: 8px 12px;
+    border-radius: 10px;
+    border: 1px solid #111;
+    background: #111;
+    color: #fff;
+    cursor: pointer;
+  }
+  .btn.ghost { background: #fff; color: #111; }
+  .btn.danger { border-color: #c92a2a; color: #c92a2a; }
+  .btn.primary { font-weight: 600; }
+  .btn:disabled { opacity: .5; cursor: not-allowed; }
+  
+  .review-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+  }
+  .review-item {
+    background: #fff;
+    border-radius: 12px;
+    padding: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  }
+  .review-head {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 6px;
+  }
+  .review-head .author { font-weight: 700; }
+  .rating-chip {
+    display: inline-block;
+    background: #111;
+    color: #fff;
+    border-radius: 999px;
+    font-size: 12px;
+    padding: 2px 8px;
+  }
+  .review-head .date {
+    margin-left: auto;
+    font-size: 12px;
+    color: #666;
+  }
+  .review-body {
+    margin: 0;
+    white-space: pre-wrap;
+    line-height: 1.5;
+  }
+  .review-list .empty { color: #666; font-size: 14px; }
+  .review-list .empty.error { color: #c92a2a; }
+  
